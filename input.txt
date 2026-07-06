@@ -1,0 +1,12 @@
+Hello John,
+
+Please contact us at support@gmail.com
+
+Business Email:
+info@company.com
+
+Personal Email:
+abc123@yahoo.com
+
+Another Email:
+test123@hotmail.com
